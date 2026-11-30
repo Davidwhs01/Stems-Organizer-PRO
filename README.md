@@ -20,7 +20,7 @@ Baixe a versão mais recente em **[Releases](https://github.com/Davidwhs01/Stems
 ## Rodando pelo código
 ```bash
 pip install -r requirements.txt
-python stems_organizer_fixed2.py
+python main.py
 ```
 Na primeira execução, informe sua chave da API do Gemini em **Configurações**. Ela fica salva só no seu computador.
 
